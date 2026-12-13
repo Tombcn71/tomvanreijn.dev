@@ -92,7 +92,7 @@ export function Portfolio({ taal }: { taal: Taal }) {
               width={400}
               height={400}
               priority
-              className="size-44 rounded-full object-cover grayscale ring-1 ring-border sm:size-56"
+              className="size-44 rounded-full object-cover ring-1 ring-border sm:size-56"
             />
           </div>
         </section>
