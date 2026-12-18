@@ -7,6 +7,7 @@ import { Mail, Moon, Sun } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Footer } from "@/components/footer";
 import { STACK, STACK_EN, TEKSTEN, type Taal } from "@/lib/teksten";
 
 const EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "info@tomvanreijn.dev";
@@ -125,9 +126,7 @@ export function Portfolio({ taal }: { taal: Taal }) {
         </section>
       </main>
 
-      <footer className="border-t border-border py-8 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} tomvanreijn.dev. {t.rechten}
-      </footer>
+      <Footer taal={taal} rechten={t.rechten} />
     </div>
   );
 }

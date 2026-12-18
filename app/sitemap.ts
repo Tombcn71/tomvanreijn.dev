@@ -7,5 +7,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: SITE_URL, lastModified: nu, alternates: { languages: talen } },
     { url: `${SITE_URL}/nl`, lastModified: nu, alternates: { languages: talen } },
+    ...["privacy", "terms", "cookies"].flatMap((p) => [
+      { url: `${SITE_URL}/${p}`, lastModified: nu },
+      { url: `${SITE_URL}/nl/${p}`, lastModified: nu },
+    ]),
   ];
 }
