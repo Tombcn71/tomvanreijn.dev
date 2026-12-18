@@ -6,8 +6,8 @@ type Sectie = { kop: string; tekst: string[] };
 type Inhoud = { titel: string; secties: Sectie[] };
 
 const wie = {
-  en: `${B.naam} (trading as ${B.handelsnaam}), NIF/NIE ${B.nif}, ${B.adres}. Email: ${B.email}.`,
-  nl: `${B.naam} (handelsnaam ${B.handelsnaam}), NIF/NIE ${B.nif}, ${B.adres}. E-mail: ${B.email}.`,
+  en: `${B.naam}, NIF/NIE ${B.nif}, ${B.adres}. Email: ${B.email}.`,
+  nl: `${B.naam}, NIF/NIE ${B.nif}, ${B.adres}. E-mail: ${B.email}.`,
 };
 
 export const JURIDISCH: Record<Taal, Record<Pagina, Inhoud>> = {

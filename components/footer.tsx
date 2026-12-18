@@ -12,9 +12,7 @@ export function Footer({ taal, rechten }: { taal: Taal; rechten: string }) {
     <footer className="border-t border-border text-sm text-muted-foreground">
       <div className="mx-auto grid max-w-5xl gap-8 px-4 py-12 sm:grid-cols-[2fr_1fr_1fr]">
         <div>
-          <p className="font-semibold tracking-tight text-foreground">
-            tomvanreijn<span className="text-muted-foreground">.dev</span>
-          </p>
+          <p className="font-semibold text-foreground">{nl ? "Bedrijfsgegevens" : "Company details"}</p>
           <address className="mt-3 space-y-1 not-italic text-xs leading-relaxed">
             <p>{B.naam}</p>
             <p>NIF/NIE: {B.nif}</p>
@@ -50,7 +48,7 @@ export function Footer({ taal, rechten }: { taal: Taal; rechten: string }) {
         </div>
       </div>
       <div className="border-t border-border py-5 text-center text-xs">
-        © {new Date().getFullYear()} {B.handelsnaam}. {rechten}
+        © {new Date().getFullYear()} {B.naam}. {rechten}
       </div>
     </footer>
   );
